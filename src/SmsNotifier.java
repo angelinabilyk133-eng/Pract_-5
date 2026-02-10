@@ -12,5 +12,6 @@ class MultiNotifier implements SmsNotifier, EmailNotifier {
         SmsNotifier.super.send(msg);
         EmailNotifier.super.send(msg);
         System.out.println("Всі повідомлення відправлено.");
+
     }
 }
